@@ -6,12 +6,12 @@ My exercise solutions from Kaggle Learn's data science courses, organized lesson
 
 | # | Lesson | File |
 |---|--------|------|
-| 1 | Creating, Reading and Writing | [01_creating_reading_writing.py](lessons/01_creating_reading_writing.py) |
-| 2 | Indexing, Selecting and Assigning | [02_indexing_selecting_assigning.py](lessons/02_indexing_selecting_assigning.py) |
-| 3 | Summary Functions and Maps | [03_summary_functions_and_maps.py](lessons/03_summary_functions_and_maps.py) |
-| 4 | Grouping and Sorting | [04_grouping_and_sorting.py](lessons/04_grouping_and_sorting.py) |
-| 5 | Data Types and Missing Values | [05_data_types_and_missing_values.py](lessons/05_data_types_and_missing_values.py) |
-| 6 | Renaming and Combining | [06_renaming_and_combining.py](lessons/06_renaming_and_combining.py) |
+| 1 | Creating, Reading and Writing | [01_creating_reading_writing.py](pandas/01_creating_reading_writing.py) |
+| 2 | Indexing, Selecting and Assigning | [02_indexing_selecting_assigning.py](pandas/02_indexing_selecting_assigning.py) |
+| 3 | Summary Functions and Maps | [03_summary_functions_and_maps.py](pandas/03_summary_functions_and_maps.py) |
+| 4 | Grouping and Sorting | [04_grouping_and_sorting.py](pandas/04_grouping_and_sorting.py) |
+| 5 | Data Types and Missing Values | [05_data_types_and_missing_values.py](pandas/05_data_types_and_missing_values.py) |
+| 6 | Renaming and Combining | [06_renaming_and_combining.py](pandas/06_renaming_and_combining.py) |
 
 ## Data Cleaning
 
