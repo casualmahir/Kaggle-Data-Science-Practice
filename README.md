@@ -68,6 +68,10 @@ The code runs in Kaggle notebooks (BigQuery public data), so it is not runnable 
 - The files are meant to be read alongside the Kaggle notebooks. They won't run outside Kaggle, because the datasets live there.
 - This is Phase 3 (Data Science) of my [mobile-ai-roadmap](https://github.com/casualmahir/mobile-ai-roadmap).
 
+## Projects
+
+- [Bangladesh-Food-Prices-Analysis](https://github.com/casualmahir/Bangladesh-Food-Prices-Analysis): my first data project, using the pandas, data cleaning and visualization skills from these courses.
+
 ## Next
 
-A small data analysis project of my own, then machine learning with scikit-learn.
+Machine learning with scikit-learn: [Kaggle-Machine-Learning-Practice](https://github.com/casualmahir/Kaggle-Machine-Learning-Practice).
