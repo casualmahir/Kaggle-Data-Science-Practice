@@ -35,6 +35,33 @@ My exercise solutions from Kaggle Learn's data science courses, organized lesson
 | 6 | Choosing Plot Types and Custom Styles | [06_plot_types_and_styles.py](data-visualization/06_plot_types_and_styles.py) |
 | 7 | Final Project | [07_final_project.py](data-visualization/07_final_project.py) |
 
+## Intro to SQL
+
+Exercises from Kaggle's Intro to SQL course, run on BigQuery public datasets. Folder: `intro-to-sql/`.
+
+| File | Topic | Dataset |
+|---|---|---|
+| `01_getting_started.py` | Datasets, tables, schemas | Chicago crime |
+| `02_select_from_where.py` | SELECT, FROM, WHERE | OpenAQ air quality |
+| `03_group_by_having_count.py` | GROUP BY, HAVING, COUNT | Hacker News |
+| `04_order_by.py` | AVG, ORDER BY | World Bank education |
+| `05_as_and_with.py` | AS, WITH (CTEs), EXTRACT | Chicago taxi trips |
+| `06_joining_data.py` | INNER JOIN, LIKE | Stack Overflow |
+
+### Some results
+- Education spending (2010 to 2017): Cuba spent the largest share of GDP, 12.84%, ahead of Micronesia (12.47%) and the Solomon Islands (10.00%).
+- Chicago taxis (Jan to Mar 2016): the busiest hour was 18:00 (429,861 trips) and the slowest was 17:00 (14.6 mph). 5:00 was the fastest, at 34 mph.
+- Chicago taxi data covers 2013 to 2023, with nothing in 2020 and 2021.
+
+### What I learned
+- SELECT, FROM and WHERE pull the rows I need. `LIKE` with `%` searches text.
+- GROUP BY with COUNT, AVG and HAVING turns raw rows into summaries, the way `groupby` does in pandas but on much larger data.
+- A WITH clause (CTE) keeps a harder query readable.
+- A JOIN links two tables, such as questions and answers, so I can answer questions neither table answers alone.
+- `maximum_bytes_billed` cancels a query before it uses too much quota.
+
+The code runs in Kaggle notebooks (BigQuery public data), so it is not runnable elsewhere without a Google Cloud account.
+
 ## About
 
 - These are my own answers, with comments in my own words.
